@@ -3,13 +3,12 @@
 
 **Building @BlankSage**
 
-Some other side projects I am working on: 
-
 - Curtain
 - pliantui
-- Dukaan360
+- Mojave
+<!-- - Dukaan360 -->
 - Bottleneck
 - envaar
-- Kalki
+<!-- - Kalki -->
  
 
